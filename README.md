@@ -4,9 +4,9 @@
 
 I build Salesforce applications that help teams track requests, review documents and recover from integration failures.
 
-## Featured project ? NEXORA AI
+## Featured project - NEXORA AI
 
-[Explore the synthetic lab](https://sivavaliveti.github.io/nexora-ai-demo/) ? [Case study](https://github.com/sivavaliveti/nexora-ai-demo) ? [English walkthrough](https://sivavaliveti.github.io/nexora-ai-demo/assets/NEXORA_AI_Demo_English.mp4)
+[Explore the synthetic lab](https://sivavaliveti.github.io/nexora-ai-demo/) | [Case study](https://github.com/sivavaliveti/nexora-ai-demo) | [English walkthrough](https://sivavaliveti.github.io/nexora-ai-demo/assets/NEXORA_AI_Demo_English.mp4)
 
 The authenticated application uses Apex, Lightning Web Components, Visualforce and SOQL. My toolkit includes LDS, user-mode data access, permission sets, REST APIs, Queueable Apex and scheduled retries. The public lab runs in the browser with fictional records.
 
