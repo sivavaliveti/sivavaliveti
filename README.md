@@ -1,13 +1,21 @@
-![NEXORA AI](banner.svg)
+![VS Innovations | NEXORA AI](banner.svg)
+
 # Valiveti Sivaiah Chowdary
-**Salesforce Developer**
+**Salesforce Developer** - VS Innovations
 
-I build Salesforce applications that help teams track requests, review documents and recover from integration failures.
+VS Innovations is my personal portfolio brand. I build Salesforce applications that help teams track work, review documents and recover from failed integrations.
 
-## Featured project - NEXORA AI
+## NEXORA AI
+Intelligent Enterprise Operations and Automation Platform
 
-[Explore the synthetic lab](https://sivavaliveti.github.io/nexora-ai-demo/) | [Case study](https://github.com/sivavaliveti/nexora-ai-demo) | [English walkthrough](https://sivavaliveti.github.io/nexora-ai-demo/assets/NEXORA_AI_Demo_English.mp4)
+[Interactive demo](https://sivavaliveti.github.io/nexora-ai-demo/) | [Case study](https://github.com/sivavaliveti/nexora-ai-demo) | [English walkthrough](https://sivavaliveti.github.io/nexora-ai-demo/assets/NEXORA_AI_Demo_English.mp4)
 
-The authenticated application uses Apex, Lightning Web Components, Visualforce and SOQL. My toolkit includes LDS, user-mode data access, permission sets, REST APIs, Queueable Apex and scheduled retries. The public lab runs in the browser with fictional records.
+- **Interface** - Lightning Web Components, Lightning Data Service, UI API and Visualforce.
+- **Automation** - Apex, SOQL, REST staging, Queueable processing, scheduled retries and independent document review.
+- **Security** - User-mode operations, permission sets and restricted AI inputs. The public demo uses synthetic data in the browser.
 
-The scoped regression run passed 32 NEXORA test methods. Measured Apex coverage reached 802 of 868 executable lines across the project classes and trigger. Local Jest passed 28 tests.
+Release validation passed 39 scoped Apex tests. The component suite passed 29 Jest tests. A 200-request synthetic benchmark used one query and one DML statement, followed by a rollback.
+
+*Engineering Intelligent Business Solutions*
+
+Scoped NEXORA coverage reached 840 of 881 executable Apex lines (95.35%).
