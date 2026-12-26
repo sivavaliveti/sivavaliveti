@@ -19,3 +19,5 @@ Release validation passed 39 scoped Apex tests. The component suite passed 29 Je
 *Engineering Intelligent Business Solutions*
 
 Scoped NEXORA coverage reached 840 of 881 executable Apex lines (95.35%).
+
+[Salesforce source and test evidence](https://github.com/sivavaliveti/nexora-ai-salesforce)
